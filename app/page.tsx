@@ -24,7 +24,7 @@ export default function Page() {
       </main>
       <footer className="border-t border-border">
         <div className="mx-auto flex max-w-5xl justify-center px-6 py-8 font-mono text-xs text-muted-foreground">
-          <p className="text-center">{'© 2026 Lukman Hakim — AI Data Trainer & RLHF Evaluator'}</p>
+          <p className="text-center">{'© 2026 Lukman Hakim — Built with AI'}</p>
         </div>
       </footer>
     </div>
